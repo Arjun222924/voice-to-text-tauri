@@ -28,3 +28,4 @@ log = "0.4"
 # ---- Offline Speech (VOSK) ----
 vosk = "0.3"
 cpal = "0.15"
+tauri-plugin-dialog = "2"
